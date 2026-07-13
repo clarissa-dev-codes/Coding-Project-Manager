@@ -61,6 +61,10 @@ int main()
             system("cls"); // Clear the console (use "cls" for Windows)
             main();
         }
+        else if(choice == 4)
+        {
+            break;
+        }
         else
         {
             cout << "Invalid selection. Please try again." << endl;
@@ -68,5 +72,9 @@ int main()
             main();
         }
     }while(choice != 4);
+
+    cout << "Closing window..." << endl;
+    std::this_thread::sleep_for(std::chrono::seconds(2));
+    exit(0);
 
 }
