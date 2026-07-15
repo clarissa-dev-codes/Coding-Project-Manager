@@ -53,6 +53,8 @@ int main()
             cout << "Marking project as completed..." << endl;
             cout << endl;
             system("cls"); // Clear the console (use "cls" for Windows)
+            viewExistingProjects();
+            cout << endl;
             markProjectAsCompleted();
             cout << endl << "Press Enter to return to the main menu..." << endl;
             std::this_thread::sleep_for(std::chrono::seconds(2)); // Wait for 2 seconds
